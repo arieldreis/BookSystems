@@ -57,7 +57,7 @@ function validarFormulario() {
 // LISTAR LIVROS
 async function listarLivros() {
     try {
-        const response = await fetch(`/${API_ROUTES.list}`);
+        const response = await fetch(API_ROUTES.list);
 
         if (!response.ok) {
             throw new Error("Erro ao buscar livros.");
@@ -124,7 +124,7 @@ async function listarLivros() {
 
 // CADASTRAR LIVRO
 async function cadastrarLivro(dados) {
-    const response = await fetch(`${API_ROUTES.create}`, {
+    const response = await fetch(API_ROUTES.create, {
         method: "POST",
         headers: {
             "Content-Type": "application/json"

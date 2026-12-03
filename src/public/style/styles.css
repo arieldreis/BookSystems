@@ -9,6 +9,7 @@ body {
     font-family: Arial, sans-serif;
     background: #f1f5f9;
     color: #1e293b;
+    margin: 20px;
 }
 
 .container {
@@ -90,11 +91,17 @@ button:hover {
 
 .actions {
     display: flex;
-    gap: 10px;
-    margin-top: 15px;
+    gap: 12px;
+    margin-top: 18px;
+    flex-wrap: wrap;
 }
 
-.delete {
+.actions button {
+    min-width: 90px;
+    padding: 11px 18px;
+}
+
+.actions .delete {
     background: #dc2626;
 }
 
